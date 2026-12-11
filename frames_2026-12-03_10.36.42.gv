@@ -1,0 +1,7 @@
+digraph G {
+"world" -> "robot"[label=" Broadcaster: default_authority\nAverage rate: 10.207\nBuffer length: 4.801\nMost recent transform: 1796274402.951905\nOldest transform: 1796274398.151289\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1796274402.9665887"[ shape=plaintext ] ;
+}->"world";
+}
